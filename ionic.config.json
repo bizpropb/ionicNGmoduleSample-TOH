@@ -1,0 +1,7 @@
+{
+  "name": "SampleNG",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
